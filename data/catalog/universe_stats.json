@@ -1,0 +1,47 @@
+{
+  "updated_utc": "2026-05-28T10:10:40.606555+00:00",
+  "disclaimer": "不存在覆盖「全宇宙全部星球」的单一资料文件。天文学数据分散在多个机构数据库中，且持续更新；本目录仅缓存与观星/太阳系相关的可下载子集。",
+  "domains": [
+    {
+      "title": "太阳系",
+      "lines": [
+        "8 颗行星、5 颗 IAU 矮行星、数百颗卫星、数以亿计小行星与彗星",
+        "轨道与物理参数：JPL SBDB / Horizons / DE421 星历"
+      ],
+      "references": [
+        "https://solarsystem.nasa.gov/",
+        "https://ssd.jpl.nasa.gov/"
+      ]
+    },
+    {
+      "title": "系外行星",
+      "lines": [
+        "已确认约 6000+ 颗（档案每日更新），另有大量候选体",
+        "本仓库缓存 PS 表 default_flag=1 的默认解"
+      ],
+      "references": [
+        "https://exoplanetarchive.ipac.caltech.edu/"
+      ]
+    },
+    {
+      "title": "恒星与银河系",
+      "lines": [
+        "银河系约千亿–四千亿颗恒星；Gaia 已编目约 18 亿源",
+        "本仓库可缓存 20 pc 内 Gaia 高视差恒星子集"
+      ],
+      "references": [
+        "https://www.cosmos.esa.int/web/gaia"
+      ]
+    },
+    {
+      "title": "宇宙尺度",
+      "lines": [
+        "可观测宇宙直径约 930 亿光年；星系约 2 万亿个",
+        "绝大多数遥远天体仅有位置、红移、亮度等基础参数"
+      ],
+      "references": [
+        "https://science.nasa.gov/universe/"
+      ]
+    }
+  ]
+}

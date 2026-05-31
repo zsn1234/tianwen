@@ -1,0 +1,7 @@
+# 降低 ForwardMsg 缓存相关连接错误（见 streamlit/streamlit#11357）
+[runner]
+fastReruns = false
+
+[server]
+enableCORS = false
+enableXsrfProtection = true

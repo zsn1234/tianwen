@@ -1,0 +1,55 @@
+id,name_zh,name_en,body_type,parent_id,diameter_km,ephemeris_key,kepler_key,semi_major_au,orbital_period_days,mass_kg,color,has_rings,ring_tilt_deg,description
+sun,太阳,Sun,star,,1392700,sun,,,,1.989e30,#FFF5E1,false,,G2V型主序星 太阳系中心天体
+mercury,水星,Mercury,planet,,4879.4,mercury,mercury,0.3871,87.97,3.301e23,#B5A7A7,false,,距太阳最近的行星 无大气 无卫星
+venus,金星,Venus,planet,,12103.6,venus,venus,0.7233,224.70,4.869e24,#E8CDA0,false,,浓厚CO2大气 温室效应极强 逆行自转
+earth,地球,Earth,planet,,12756.3,earth,earth,1.0000,365.24,5.974e24,#4A90D9,false,,唯一已知存在生命的行星
+mars,火星,Mars,planet,,6792.4,mars barycenter,mars,1.5237,686.93,6.417e23,#C1440E,false,,红色行星 拥有太阳系最高火山
+jupiter,木星,Jupiter,planet,,142984,jupiter barycenter,jupiter,5.2029,4332.59,1.899e27,#C88B3A,true,3.13,太阳系最大行星 大红斑风暴
+saturn,土星,Saturn,planet,,120536,saturn barycenter,saturn,9.5367,10759.22,5.685e26,#E8D5A3,true,26.73,壮观环系统 密度低于水
+uranus,天王星,Uranus,planet,,51118,uranus barycenter,uranus,19.189,30688.50,8.682e25,#7EC8E3,true,97.77,侧躺自转的冰巨星
+neptune,海王星,Neptune,planet,,49528,neptune barycenter,neptune,30.070,60195.00,1.024e26,#4169E1,true,28.32,太阳系最远行星 风速最快
+pluto,冥王星,Pluto,dwarf_planet,,2376.6,pluto barycenter,pluto,39.482,90560.00,1.303e22,#C4A882,false,,IAU 2006降级为矮行星 心形冰原
+ceres,谷神星,Ceres,dwarf_planet,,939.4,,ceres,2.769,1681.60,9.39e20,#8B8682,false,,小行星带最大天体 唯一矮行星
+eris,阋神星,Eris,dwarf_planet,,2326,,eris,67.78,203600.00,1.66e22,#D0D0D8,false,,离散盘矮行星 曾引发冥王星降级
+makemake,鸟神星,Makemake,dwarf_planet,,1430,,makemake,45.79,113183.00,3.1e21,#C8B8A0,false,,柯伊伯带矮行星
+haumea,妊神星,Haumea,dwarf_planet,,1560,,haumea,43.18,103647.00,4.006e21,#B8C8D0,true,75.0,极速自转椭球形矮行星 拥有环
+sedna,塞德娜,Sedna,dwarf_planet,,995,,sedna,518.57,4404480.00,1.0e21,#A09090,false,,极远距离候选矮行星 近日点76AU
+quaoar,创神星,Quaoar,dwarf_planet,,1070,,quaoar,43.405,104636.00,1.4e21,#B0A898,false,,柯伊伯带天体 拥有环
+orcus,亡神星,Orcus,dwarf_planet,,917,,orcus,39.42,90657.00,6.3e20,#A09898,false,,冥王星的轨道共振伴体 2:3共振
+gonggong,共工星,Gonggong,dwarf_planet,,1280,,gonggong,67.21,202003.00,1.75e21,#C8A8A0,false,,离散盘候选矮行星 红色表面
+salacia,萨拉西亚,Salacia,dwarf_planet,,846,,salacia,42.184,100073.00,4.86e20,#A0A0A8,false,,柯伊伯带候选矮行星
+vesta,灶神星,Vesta,asteroid,,525,,vesta,2.362,1325.60,,#D0C0B0,false,,主带第二大小行星 V型光谱
+pallas,智神星,Pallas,asteroid,,512,,pallas,2.773,1686.00,,#B0B0C0,false,,主带第三大小行星 B型光谱 高倾角
+hygiea,健神星,Hygiea,asteroid,,434,,hygiea,3.140,2030.30,,#808080,false,,主带第四大 C型光谱 近球形
+juno,婚神星,Juno,asteroid,,233,,juno,2.670,1592.60,,#C0B098,false,,S型小行星
+eros,爱神星,Eros,asteroid,,16.84,,eros,1.458,643.20,,#D0B898,false,,近地小行星 NEAR探测器造访
+itokawa,丝川,Itokawa,asteroid,,0.33,,itokawa,1.324,556.40,,#C0B090,false,,隼鸟号采样返回目标 S型
+bennu,贝努,Bennu,asteroid,,0.49,,bennu,1.126,436.60,,#707070,false,,OSIRIS-REx采样返回目标 B型
+ryugu,龙宫,Ryugu,asteroid,,0.896,,ryugu,1.190,474.00,,#606060,false,,隼鸟2号采样返回目标 Cb型
+apophis,毁神星,Apophis,asteroid,,0.37,,apophis,0.922,323.60,,#A08060,false,,近地小行星 2029年近距离掠地
+eunomia,司法星,Eunomia,asteroid,,268,,eunomia,2.644,1571.10,,#D0C0A0,false,,S型主带小行星
+psyche,灵神星,Psyche,asteroid,,226,,psyche,2.923,1828.00,,#D0C8A0,false,,M型金属小行星 NASA探测目标
+themis,神卫星,Themis,asteroid,,198,,themis,3.129,2021.00,,#606060,false,,C型小行星 表面可能含水冰
+cybele,原神星,Cybele,asteroid,,275,,cybele,3.433,2328.00,,#707070,false,,C型外主带小行星
+sylvia,林神星,Sylvia,asteroid,,274,,sylvia,3.490,2381.00,,#A0A0A0,false,,X型 拥有两颗卫星
+hektor,赫克托尔,Hektor,asteroid,,225,,hektor,5.260,4403.00,,#806060,false,,D型木星特洛伊群最大者
+davida,大卫达,Davida,asteroid,,289,,davida,3.168,2060.00,,#707070,false,,C型主带第七大
+interamnia,因特拉姆尼亚,Interamnia,asteroid,,326,,interamnia,3.064,1959.00,,#606060,false,,F型主带第五大
+europa_52,欧罗巴星,Europa52,asteroid,,315,,europa_52,3.095,1994.00,,#606060,false,,C型主带第六大 非木卫二
+euphrosyne,郁神星,Euphrosyne,asteroid,,268,,euphrosyne,3.146,2037.00,,#606060,false,,C型高倾角小行星
+bamberga,班贝格星,Bamberga,asteroid,,229,,bamberga,2.682,1604.60,,#606060,false,,C型高偏心率小行星
+gaspra,加斯普拉,Gaspra,asteroid,,12.2,,gaspra,2.210,1199.00,,#D0C0A0,false,,S型 伽利略号飞越
+ida,艾达,Ida,asteroid,,31.4,,ida,2.862,1768.00,,#D0C0A0,false,,S型 拥有卫星Dactyl
+mathilde,马蒂尔德,Mathilde,asteroid,,52.8,,mathilde,2.646,1574.00,,#505050,false,,C型 NEAR号飞越
+halley,哈雷彗星,Halley,comet,,11,,halley,17.79,27510.00,,#E0E8FF,false,,最著名周期彗星 周期75.3年
+encke,恩克彗星,Encke,comet,,4.86,,encke,2.218,1204.00,,#E0E0F0,false,,周期最短的彗星 3.3年
+faye,法耶彗星,Faye,comet,,3.5,,faye,3.84,2745.00,,#D8D8F0,false,,周期7.5年
+d_arrest,达雷斯特彗星,DArrest,comet,,3.2,,d_arrest,3.48,2378.00,,#D0D0E8,false,,周期6.5年
+tempel1,坦普尔1号,Tempel1,comet,,6.0,,tempel1,3.13,2016.00,,#D8D8F0,false,,Deep Impact任务目标
+borrelly,博雷利彗星,Borrelly,comet,,6.0,,borrelly,3.61,2505.00,,#D0D0E0,false,,Deep Space 1飞越
+giacobini_zinner,贾可比尼-津纳,GiacobiniZinner,comet,,2.0,,giacobini_zinner,3.52,2415.00,,#D8D8F0,false,,天龙座流星雨母体
+grigg_skyellerup,格里格-斯克耶勒鲁普,GriggSkjellerup,comet,,2.6,,grigg_skyellerup,2.97,1865.00,,#D0D0E8,false,,周期5.1年
+wirtanen,维尔塔宁,Wirtanen,comet,,1.2,,wirtanen,3.10,1994.00,,#E0E0F0,false,,周期5.5年
+churyumov_gerasimenko,丘留莫夫-格拉西缅科,ChuryumovGerasimenko,comet,,3.5,,churyumov_gerasimenko,3.51,2352.00,,#A0A0B0,false,,Rosetta任务目标 鸭形彗核
+wild2,怀尔德2号,Wild2,comet,,4.5,,wild2,3.44,2334.00,,#D0D0E0,false,,Stardust任务采样目标
+hartley2,哈特利2号,Hartley2,comet,,1.6,,hartley2,3.44,2334.00,,#D8D8F0,false,,EPOXI任务飞越 花生形彗核

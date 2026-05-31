@@ -1,0 +1,70 @@
+id,name_zh,name_en,parent_id,diameter_km,moon_orbit_au,moon_period_days,moon_phase_deg,color,description
+moon,月球,Moon,earth,3475,0.0025696,27.3217,0,#C0C0C0,地球唯一天然卫星 潮汐锁定
+phobos,火卫一,Phobos,mars,22.4,0.00006271,0.31891,0,#8B7D6B,距火星最近的卫星 逐渐靠近火星
+deimos,火卫二,Deimos,mars,12.4,0.00015665,1.26240,0,#9C8B7A,火星外侧卫星 形状不规则
+metis,木卫十六,Metis,jupiter,43,0.00085354,0.2948,0,#A09080,木星最内侧已知卫星
+adrastea,木卫十五,Adrastea,jupiter,16,0.00086023,0.2983,0,#B0A090,木星环牧羊犬卫星
+amalthea,木卫五,Amalthea,jupiter,167,0.00121225,0.4982,0,#CD853F,木星最大内侧卫星 不规则形
+thebe,木卫十四,Thebe,jupiter,99,0.00148393,0.6745,0,#8B8378,木星内侧卫星
+io,木卫一,Io,jupiter,3643,0.00281860,1.76914,0,#FFD700,太阳系火山活动最剧烈的天体
+europa,木卫二,Europa,jupiter,3122,0.00448700,3.55118,0,#F5E6C8,冰壳下可能存在液态水海洋
+ganymede,木卫三,Ganymede,jupiter,5262,0.00715295,7.15455,0,#A89078,太阳系最大卫星 拥有自身磁场
+callisto,木卫四,Callisto,jupiter,4821,0.01258307,16.68902,0,#5C4033,表面陨石坑极密 古老表面
+leda,木卫十三,Leda,jupiter,16,0.07478500,241.75,0,#8B8378,Himalia群不规则卫星
+himalia,木卫六,Himalia,jupiter,170,0.07655400,250.37,0,#8B8378,Himalia群最大卫星
+lysithea,木卫十,Lysithea,jupiter,36,0.07849200,259.89,0,#8B8378,Himalia群不规则卫星
+elara,木卫七,Elara,jupiter,86,0.07873500,261.14,0,#8B7D6B,Himalia群不规则卫星
+ananke,木卫十二,Ananke,jupiter,28,0.14334900,-642.02,0,#696969,Ananke群核心 逆行
+carme,木卫十一,Carme,jupiter,46,0.15493700,-721.82,0,#696969,Carme群核心 逆行
+pasiphae,木卫八,Pasiphae,jupiter,60,0.15775700,-741.09,0,#696969,Pasiphae群核心 逆行
+sinope,木卫九,Sinope,jupiter,38,0.16075600,-762.33,0,#696969,Pasiphae群 逆行
+pan,土卫十八,Pan,saturn,28,0.00089295,0.5750,0,#C0B0A0,土星A环缝隙牧羊犬卫星
+daphnis,土卫三十五,Daphnis,saturn,8,0.00091245,0.5940,0,#C0B0A0,Keeler缝牧羊犬卫星
+atlas,土卫十五,Atlas,saturn,30,0.00091961,0.6020,0,#C0B0A0,A环外缘牧羊犬卫星
+prometheus,土卫十六,Prometheus,saturn,84,0.00093105,0.6130,0,#C0B0A0,F环内侧牧羊犬卫星
+pandora,土卫十七,Pandora,saturn,81,0.00094767,0.6290,0,#C0B0A0,F环外侧牧羊犬卫星
+epimetheus,土卫十一,Epimetheus,saturn,116,0.00101218,0.6945,0,#C0B0A0,与Janus共轨互换
+janus,土卫十,Janus,saturn,178,0.00101218,0.6945,0,#C0B0A0,与Epimetheus共轨互换
+mimas,土卫一,Mimas,saturn,396,0.00124021,0.9424,0,#D0D0D0,巨大撞击坑 死星外观
+methone,土卫三十二,Methone,saturn,3,0.00129831,1.0100,0,#E0E0E0,极小蛋形卫星
+pallene,土卫三十三,Pallene,saturn,4,0.00141888,1.1540,0,#E0E0E0,小卫星
+enceladus,土卫二,Enceladus,saturn,504,0.00159112,1.3702,0,#FFFFFF,南极间歇泉 地下海洋
+tethys,土卫三,Tethys,saturn,1066,0.00196960,1.8878,0,#E8E8E8,巨大峡谷Odysseus坑
+telesto,土卫十三,Telesto,saturn,25,0.00196962,1.8878,0,#E0E0E0,Tethys的L4特洛伊
+calypso,土卫十四,Calypso,saturn,20,0.00196962,1.8878,0,#E0E0E0,Tethys的L5特洛伊
+dione,土卫四,Dione,saturn,1123,0.00252284,2.7369,0,#D8D0C8,冰悬崖
+helene,土卫十二,Helene,saturn,37,0.00252284,2.7369,0,#D0C8C0,Dione的L4特洛伊
+polydeuces,土卫三十四,Polydeuces,saturn,2,0.00252284,2.7369,0,#D0D0D0,Dione的L5特洛伊
+rhea,土卫五,Rhea,saturn,1529,0.00352326,4.5175,0,#D8D0C8,土星第二大卫星 可能有环
+titan,土卫六,Titan,saturn,5151,0.00816802,15.9454,0,#D4A017,太阳系第二大卫星 浓厚大气甲烷湖
+hyperion,土卫七,Hyperion,saturn,266,0.01003707,21.2766,0,#A09080,形状极不规则 混沌自转
+iapetus,土卫八,Iapetus,saturn,1471,0.02381480,79.3215,0,#808080,两半球颜色极端差异 赤道山脊
+phoebe,土卫九,Phoebe,saturn,213,0.08655000,-548.02,0,#4A4A4A,最大逆行不规则卫星 可能捕获自柯伊伯带
+cordelia,天卫六,Cordelia,uranus,26,0.00033256,0.3350,0,#A0A0B0,天王星最内侧已知卫星
+ophelia,天卫七,Ophelia,uranus,32,0.00035938,0.3764,0,#A0A0B0,Epsilon环牧羊犬卫星
+bianca,天卫八,Bianca,uranus,54,0.00039548,0.4346,0,#B0B0C0,内侧小卫星
+cressida,天卫九,Cressida,uranus,82,0.00041287,0.4636,0,#B0B0C0,内侧小卫星
+desdemona,天卫十,Desdemona,uranus,70,0.00041883,0.4737,0,#B0B0C0,内侧小卫星
+juliet,天卫十一,Juliet,uranus,106,0.00043019,0.4931,0,#B0B0C0,内侧小卫星
+portia,天卫十二,Portia,uranus,140,0.00044181,0.5132,0,#B0B0C0,内侧最大不规则卫星群
+rosalind,天卫十三,Rosalind,uranus,72,0.00046741,0.5585,0,#B0B0C0,内侧小卫星
+belinda,天卫十四,Belinda,uranus,90,0.00050303,0.6235,0,#B0B0C0,内侧小卫星
+puck,天卫十五,Puck,uranus,162,0.00057490,0.7618,0,#9090A0,旅行者2号发现的最大内侧卫星
+miranda,天卫五,Miranda,uranus,472,0.00086763,1.4130,0,#B0B0C0,极度不规则地质结构 巨大峡谷
+ariel,天卫一,Ariel,uranus,1158,0.00127809,2.5200,0,#C0C0D0,天王星最亮卫星 年轻表面
+umbriel,天卫二,Umbriel,uranus,1169,0.00177780,4.1440,0,#707080,天王星最暗大卫星 古老表面
+titania,天卫三,Titania,uranus,1577,0.00291132,8.7060,0,#C0C0D0,天王星最大卫星
+oberon,天卫四,Oberon,uranus,1523,0.00389941,13.4630,0,#A0A0B0,天王星第二大卫星
+naiad,海卫三,Naiad,neptune,58,0.00032226,0.29440,0,#9090A0,海王星最内侧卫星
+thalassa,海卫四,Thalassa,neptune,80,0.00033461,0.31149,0,#9090A0,内侧不规则卫星
+despina,海卫五,Despina,neptune,148,0.00035100,0.33466,0,#9090A0,内侧卫星
+galatea,海卫六,Galatea,neptune,158,0.00041401,0.42875,0,#9090A0,Adam环牧羊犬卫星
+larissa,海卫七,Larissa,neptune,188,0.00049163,0.55465,0,#9090A0,内侧卫星
+proteus,海卫八,Proteus,neptune,418,0.00078702,1.12232,0,#808090,海王星第二大卫星 不规则形
+triton,海卫一,Triton,neptune,2707,0.00237139,-5.87685,0,#B0C8E0,最大逆行卫星 可能捕获自柯伊伯带 氮气间歇泉
+nereid,海卫二,Nereid,neptune,340,0.03685573,360.1362,0,#808090,极高偏心率(0.75)不规则卫星
+charon,冥卫一,Charon,pluto,1212,0.00013096,6.38723,0,#909090,冥王星最大卫星 双矮行星系统
+styx,冥卫五,Styx,pluto,16,0.00028500,20.16155,0,#A0A0A0,冥王星最外侧小卫星
+nix,冥卫二,Nix,pluto,50,0.00032537,24.85463,0,#B0B0B0,冥王星卫星
+kerberos,冥卫四,Kerberos,pluto,19,0.00038608,32.16756,0,#808080,冥王星小卫星
+hydra,冥卫三,Hydra,pluto,51,0.00043261,38.20177,0,#B0B0B0,冥王星最外侧大卫星

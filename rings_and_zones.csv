@@ -1,0 +1,61 @@
+# 天问项目 — 太阳系模型可视化辅助数据
+# 环、带、区域参数 (E 层)
+
+# === 行星环系统 ===
+# 格式: planet_id, ring_name, inner_radius_km, outer_radius_km, tilt_deg, color, opacity_note
+
+## 木星环
+jupiter,halo,92000,122500,3.13,#C8C0A0,极淡薄环
+jupiter,main,122500,128940,3.13,#D0C8B0,明亮主环
+jupiter,gossamer,128940,226000,3.13,#A0A090,极薄纱环
+
+## 土星环 (最详细)
+saturn,d_ring,66900,74510,26.73,#808070,最暗内环
+saturn,c_ring,74658,92000,26.73,#A09880,半透明环
+saturn,b_ring,92000,117580,26.73,#E0D8C0,最亮最密主环
+saturn,cassini_division,117580,122170,26.73,#202020,著名缝隙
+saturn,a_ring,122170,136775,26.73,#D0C8A8,外主环
+saturn,encke_gap,133410,133740,26.73,#101010,Pan所在缝隙
+saturn,f_ring,140224,140684,26.73,#C8C0B0,窄而复杂编织环
+saturn,g_ring,166000,173200,26.73,#606060,极暗环
+saturn,e_ring,180000,480000,26.73,#404050,最外弥散环 Enceladus所在
+
+## 天王星环
+uranus,ring_6,38000,41000,97.77,#505060,最暗内环
+uranus,ring_5,41000,42500,97.77,#606070,
+uranus,ring_4,42500,44000,97.77,#707080,
+uranus,alpha_ring,44000,44500,97.77,#808090,
+uranus,beta_ring,44500,45500,97.77,#808090,
+uranus,eta_ring,47000,47500,97.77,#707080,
+uranus,gamma_ring,47500,48000,97.77,#9090A0,最亮窄环
+uranus,delta_ring,48000,49000,97.77,#707080,
+uranus,lambda_ring,49500,50000,97.77,#606070,
+uranus,epsilon_ring,51150,52800,97.77,#B0B0C0,最亮最宽主环
+uranus,nu_ring,66000,70000,97.77,#404050,外环
+uranus,mu_ring,86000,97700,97.77,#404050,最外环
+
+## 海王星环
+neptune,galle_ring,41000,43000,28.32,#505060,暗淡内环
+neptune,le_verrier_ring,53000,54000,28.32,#707080,
+neptune,lassell_ring,53000,58000,28.32,#404050,宽暗环
+neptune,arago_ring,57000,58000,28.32,#606070,
+neptune,adams_ring,62900,63200,28.32,#9090A0,含弧结构最外环
+
+## 妊神星环
+haumea,haumea_ring,2287,,75.0,#808090,2017年发现
+
+# === 区域示意 (用于3D可视化装饰) ===
+# 格式: zone_name, inner_au, outer_au, color, description
+
+zone,asteroid_belt,2.1,3.3,#303030,小行星带示意环
+zone,kuiper_belt,30.0,50.0,#202030,柯伊伯带示意环
+zone,heliopause,121.0,121.0,#101020,日球层顶示意球面
+zone,scattered_disk,50.0,2000.0,#151525,离散盘示意
+zone,oort_cloud,2000.0,100000.0,#0A0A15,奥尔特云示意球面
+
+# === 行星环半径倍数参考 (用于body_constants.py) ===
+# 格式: planet_id, ring_inner_R, ring_outer_R (以行星赤道半径倍数计)
+saturn,1.11,2.27
+jupiter,1.29,3.16
+uranus,1.50,3.94
+neptune,1.66,2.49

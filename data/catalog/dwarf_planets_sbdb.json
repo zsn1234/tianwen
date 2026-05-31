@@ -1,0 +1,75 @@
+{
+  "source": "NASA/JPL Small-Body Database (SBDB)",
+  "url": "https://ssd.jpl.nasa.gov/sbdb.cgi",
+  "fetched_utc": "2026-05-24T23:17:54.733584+00:00",
+  "count": 6,
+  "note": "IAU 官方认可的 5 颗矮行星 + 候选阋神星同类；不含全部小行星。",
+  "records": [
+    {
+      "des": "1",
+      "fullname": "1 Ceres (A801 AA)",
+      "class": null,
+      "diameter_km": "939.4",
+      "H": "3.35",
+      "albedo": "0.090",
+      "GM": "62.6284",
+      "density": "2.162",
+      "rot_per": "9.074170"
+    },
+    {
+      "des": "134340",
+      "fullname": "134340 Pluto (1930 BM)",
+      "class": null,
+      "diameter_km": null,
+      "H": "-0.55",
+      "albedo": null,
+      "GM": null,
+      "density": null,
+      "rot_per": "153.2935"
+    },
+    {
+      "des": "136199",
+      "fullname": "136199 Eris (2003 UB313)",
+      "class": null,
+      "diameter_km": null,
+      "H": "-1.26",
+      "albedo": null,
+      "GM": null,
+      "density": null,
+      "rot_per": "25.9"
+    },
+    {
+      "des": "136108",
+      "fullname": "136108 Haumea (2003 EL61)",
+      "class": null,
+      "diameter_km": null,
+      "H": "0.14",
+      "albedo": null,
+      "GM": null,
+      "density": null,
+      "rot_per": "3.9154"
+    },
+    {
+      "des": "136472",
+      "fullname": "136472 Makemake (2005 FY9)",
+      "class": null,
+      "diameter_km": null,
+      "H": "-0.25",
+      "albedo": null,
+      "GM": null,
+      "density": null,
+      "rot_per": "22.8266"
+    },
+    {
+      "des": "225088",
+      "fullname": "225088 Gonggong (2007 OR10)",
+      "class": null,
+      "diameter_km": null,
+      "H": "1.84",
+      "albedo": null,
+      "GM": null,
+      "density": null,
+      "rot_per": "22.4"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+skyfield>=1.48
+numpy>=1.24
+matplotlib>=3.8
+pillow>=10.0
+plotly>=5.18
+streamlit>=1.45.1
+streamlit-plotly-events>=0.0.6
+streamlit-plotly-events>=0.0.6

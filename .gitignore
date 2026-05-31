@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# 星历与缓存（体积大，本地生成）
+data/de421.bsp
+data/cache/trajectories/*.npz
+
+# 外部天文数据（完整库较大；保留 manifest 与 sample）
+data/catalog/exoplanets_ps.json
+data/catalog/nearby_stars_gaia.json
+data/catalog/neo_nhats_summary.json
+!data/catalog/manifest.json
+!data/catalog/universe_stats.json
+!data/catalog/*_sample.json
+
+# 输出
+output/*.png
+output/*.gif
+output/*.mp4
+output/*.html
+output/*.pdf
+output/*.ics
+output/*.json
+
+# IDE
+.idea/
+.vscode/
