@@ -260,3 +260,5 @@ print(model.as_dict())  # 字典，便于接 3D 可视化或「全宇宙」扩�
 - **彗星 / 更多小行星**：Horizons API 或 `de440s.bsp`
 - **Gaia 星表**：邻近恒星由示意坐标换为实测历元位置
 - **动画性能**：远日天体可按 `--orbit-ref neptune` 固定周期，或减少预计算帧数
+#   t i a n w e n  
+ 
